@@ -1,0 +1,30 @@
+# Unity
+Library/
+Temp/
+Obj/
+Logs/
+UserSettings/
+MemoryCaptures/
+Recordings/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.unitypackage
+*.app
+# IDE
+.vs/
+.vscode/
+.idea/
+# OS
+.DS_Store
+Thumbs.db
+# Local AI tooling
+.codex/
